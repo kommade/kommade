@@ -4,7 +4,7 @@
 
 # Jarrell Khoo
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=520&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=520&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;validation+rules+at+compile+time;free+and+open+source+software" alt="systems rust, parsers, symbolic math" />
 
 <a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&label=symrust&color=1f6feb&labelColor=6e7681" alt="symrust on crates.io" /></a>
 <a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&color=1f6feb&labelColor=6e7681" alt="docs.rs" /></a>
@@ -56,10 +56,6 @@ $$
 | [`symrust`](https://github.com/kommade/symrust) | Computer algebra engine — expression trees, integration, symbolic matrices, narrated REPL | Rust |
 | [`rod`](https://github.com/kommade/rod) | Validation declared in the type: compile-time date bounds, nested paths, groups, JSON Schema export | Rust |
 | [`nusmods-api`](https://github.com/kommade/nusmods-api) | Typed Python client for the NUSMods API — frozen dataclasses, caching, timetable parsing | Python |
-
-## Open source
-
-Everything I publish is free software — `symrust` and `rod` are GPL-3.0, and the rest is open on GitHub. Bugs, patches and blunt criticism all welcome.
 
 ## Activity
 
