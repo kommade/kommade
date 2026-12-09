@@ -4,7 +4,7 @@
 
 # Jarrell Khoo
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=560&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
+**systems rust · parsers · symbolic math** — building a computer-algebra engine
 
 <a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&label=symrust&color=1f6feb&labelColor=6e7681" alt="symrust on crates.io" /></a>
 <a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&color=1f6feb&labelColor=6e7681" alt="docs.rs" /></a>
@@ -55,6 +55,7 @@ $$
 <img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com?user=kommade&hide_border=true&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&sideNums=58a6ff" />
 
 </div>
+
 ## Toolbox
 
 <img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&theme=dark&perline=12" alt="stack" />
