@@ -4,7 +4,7 @@
 
 # Jarrell Khoo
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=520&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;validation+rules+at+compile+time;free+and+open+source+software" alt="systems rust, parsers, symbolic math" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=520&lines=cs+undergrad+%40+nus;systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;free+and+open+source+software" alt="systems rust, parsers, symbolic math" />
 
 <a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&label=symrust&color=1f6feb&labelColor=6e7681" alt="symrust on crates.io" /></a>
 <a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&color=1f6feb&labelColor=6e7681" alt="docs.rs" /></a>
