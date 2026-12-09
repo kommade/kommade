@@ -4,10 +4,7 @@
 
 # Jarrell Khoo
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;pause=1400&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
 
 <a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&amp;label=symrust&amp;color=1f6feb&amp;labelColor=6e7681" alt="symrust on crates.io" /></a>
 <a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&amp;color=1f6feb&amp;labelColor=6e7681" alt="docs.rs" /></a>
