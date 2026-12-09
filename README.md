@@ -48,6 +48,17 @@ $$
 | [`rod`](https://github.com/kommade/rod) | Validation declared in the type: compile-time date bounds, nested paths, groups, JSON Schema export | Rust |
 | [`nusmods-api`](https://github.com/kommade/nusmods-api) | Typed Python client for the NUSMods API — frozen dataclasses, caching, timetable parsing | Python |
 
+## Activity
+
+<div align="center">
+
+<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kommade&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=58a6ff&amp;text_color=8b949e&amp;icon_color=58a6ff&amp;rank_icon=github" />
+<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kommade&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;title_color=58a6ff&amp;text_color=8b949e&amp;langs_count=8" />
+
+<img width="98%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=kommade&amp;hide_border=true&amp;theme=github-compact&amp;bg_color=00000000&amp;color=8b949e&amp;line=58a6ff&amp;point=58a6ff&amp;area=true" />
+
+</div>
+
 ## Toolbox
 
 <img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&amp;theme=dark&amp;perline=12" alt="stack" />
