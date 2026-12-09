@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f6feb,100:0d1117&amp;height=130&amp;section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=130&section=header" width="100%" alt="" />
 
 # Jarrell Khoo
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=560&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
 
-<a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&amp;label=symrust&amp;color=1f6feb&amp;labelColor=6e7681" alt="symrust on crates.io" /></a>
-<a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&amp;color=1f6feb&amp;labelColor=6e7681" alt="docs.rs" /></a>
-<a href="https://github.com/kommade/symrust/actions"><img src="https://img.shields.io/github/actions/workflow/status/kommade/symrust/rust.yml?style=flat-square&amp;labelColor=6e7681" alt="CI" /></a>
-<a href="https://crates.io/crates/rod_validation"><img src="https://img.shields.io/crates/v/rod_validation?style=flat-square&amp;label=rod&amp;color=1f6feb&amp;labelColor=6e7681" alt="rod on crates.io" /></a>
+<a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&label=symrust&color=1f6feb&labelColor=6e7681" alt="symrust on crates.io" /></a>
+<a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&color=1f6feb&labelColor=6e7681" alt="docs.rs" /></a>
+<a href="https://github.com/kommade/symrust/actions"><img src="https://img.shields.io/github/actions/workflow/status/kommade/symrust/rust.yml?style=flat-square&labelColor=6e7681" alt="CI" /></a>
+<a href="https://crates.io/crates/rod_validation"><img src="https://img.shields.io/crates/v/rod_validation?style=flat-square&label=rod&color=1f6feb&labelColor=6e7681" alt="rod on crates.io" /></a>
 
 </div>
 
@@ -52,20 +52,16 @@ $$
 
 <div align="center">
 
-<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kommade&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=58a6ff&amp;text_color=8b949e&amp;icon_color=58a6ff&amp;rank_icon=github" />
-<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kommade&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;title_color=58a6ff&amp;text_color=8b949e&amp;langs_count=8" />
-
-<img width="98%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=kommade&amp;hide_border=true&amp;theme=github-compact&amp;bg_color=00000000&amp;color=8b949e&amp;line=58a6ff&amp;point=58a6ff&amp;area=true" />
+<img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com?user=kommade&hide_border=true&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&sideNums=58a6ff" />
 
 </div>
-
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&amp;theme=dark&amp;perline=12" alt="stack" />
+<img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&theme=dark&perline=12" alt="stack" />
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/jarrell-khoo-ba582520a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/kommade?tab=repositories"><img src="https://img.shields.io/badge/repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="repositories" /></a>
+<a href="https://www.linkedin.com/in/jarrell-khoo-ba582520a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/kommade?tab=repositories"><img src="https://img.shields.io/badge/repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="repositories" /></a>
 
 </div>
