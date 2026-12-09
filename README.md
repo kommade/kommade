@@ -4,13 +4,15 @@
 
 # Jarrell Khoo
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=0969DA&center=true&vCenter=true&width=560&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time#gh-light-mode-only" alt="typing" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=560&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time#gh-dark-mode-only" alt="typing" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=58A6FF&center=true&vCenter=true&width=560&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=0969DA&center=true&vCenter=true&width=560&lines=systems+rust+%C2%B7+parsers+%C2%B7+symbolic+math;building+a+computer-algebra+engine;validation+rules+at+compile+time" alt="systems rust, parsers, symbolic math" />
+</picture>
 
-<a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&label=symrust&color=1f6feb&labelColor=6e7681" alt="crates.io" /></a>
+<a href="https://crates.io/crates/symrust"><img src="https://img.shields.io/crates/v/symrust?style=flat-square&label=symrust&color=1f6feb&labelColor=6e7681" alt="symrust on crates.io" /></a>
 <a href="https://docs.rs/symrust"><img src="https://img.shields.io/docsrs/symrust?style=flat-square&color=1f6feb&labelColor=6e7681" alt="docs.rs" /></a>
 <a href="https://github.com/kommade/symrust/actions"><img src="https://img.shields.io/github/actions/workflow/status/kommade/symrust/rust.yml?style=flat-square&labelColor=6e7681" alt="CI" /></a>
-<a href="https://crates.io/crates/rod_validation"><img src="https://img.shields.io/crates/v/rod_validation?style=flat-square&label=rod&color=1f6feb&labelColor=6e7681" alt="rod" /></a>
+<a href="https://crates.io/crates/rod_validation"><img src="https://img.shields.io/crates/v/rod_validation?style=flat-square&label=rod&color=1f6feb&labelColor=6e7681" alt="rod on crates.io" /></a>
 
 </div>
 
@@ -20,16 +22,18 @@
 
 ```mermaid
 flowchart LR
-  T["x^2 e^x"] --> L[lexer] --> P[parser] --> E["Expr tree<br/>Arc-shared nodes"]
-  E --> D[derivative]
-  E --> A["antiderivative<br/>10 techniques"]
-  E --> M[limits]
-  E --> V["linear algebra<br/>LU · QR · SVD · eigen"]
-  D --> R["exact result<br/>Rat · Surd · Complex"]
+  T["x^2 e^x"] --> L["lexer"]
+  L --> P["parser"]
+  P --> E["Expr tree"]
+  E --> D["derivative"]
+  E --> A["antiderivative"]
+  E --> M["limits"]
+  E --> V["linear algebra"]
+  D --> R["exact result"]
   A --> R
   M --> R
   V --> R
-  R --> X[LaTeX export]
+  R --> X["LaTeX export"]
 ```
 
 ```rust
@@ -41,7 +45,7 @@ let antiderivative = f.get_antiderivative().unwrap();
 
 let gaussian = create_expr!("e ^ (-(x ^ 2))").unwrap();
 gaussian.integrate(Real::neg_infinity(), Real::infinity()).unwrap();
-// sqrt(pi)  — exact, not 1.7724538509055159
+// sqrt(pi) — exact, not 1.7724538509055159
 ```
 
 $$
@@ -50,16 +54,18 @@ $$
 
 ## Selected work
 
-| | Project | What it does | Stack |
-| --- | --- | --- | --- |
-| ⚙ | [`symrust`](https://github.com/kommade/symrust) | Computer algebra engine — expression trees, integration, symbolic matrices, narrated REPL | Rust |
-| 🧾 | [`rod`](https://github.com/kommade/rod) | Validation declared in the type: compile-time date bounds, nested paths, groups, JSON Schema export | Rust |
-| 📚 | [`nusmods-api`](https://github.com/kommade/nusmods-api) | Typed Python client for the NUSMods API — frozen dataclasses, caching, timetable parsing | Python |
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [`symrust`](https://github.com/kommade/symrust) | Computer algebra engine — expression trees, integration, symbolic matrices, narrated REPL | Rust |
+| [`rod`](https://github.com/kommade/rod) | Validation declared in the type: compile-time date bounds, nested paths, groups, JSON Schema export | Rust |
+| [`nusmods-api`](https://github.com/kommade/nusmods-api) | Typed Python client for the NUSMods API — frozen dataclasses, caching, timetable parsing | Python |
 
 ## Toolbox
 
-<img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&theme=dark&perline=12#gh-dark-mode-only" alt="stack" />
-<img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&theme=light&perline=12#gh-light-mode-only" alt="stack" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&theme=dark&perline=12" />
+  <img src="https://skillicons.dev/icons?i=rust,python,ts,react,nextjs,java,lua,postgres,redis,mongo,linux,vercel&theme=light&perline=12" alt="stack" />
+</picture>
 
 <div align="center">
 
